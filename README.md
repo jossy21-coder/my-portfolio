@@ -1,6 +1,6 @@
-# Yosef Mihiret — Portfolio
+# My — Portfolio
 
-Personal portfolio for **Yosef Mihiret**, a full-stack developer and AI integration specialist based in Addis Ababa, Ethiopia.
+a full-stack developer and AI integration specialist based in Addis Ababa, Ethiopia.
 
 > Most developers will build you a product. I'll build you one that thinks.
 
