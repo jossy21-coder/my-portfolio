@@ -9,37 +9,37 @@ Live site content covers journey, AI capabilities, filtered project work, servic
 ## Demo
 
 **Live site:**
-(https://yosef-phi.vercel.app/)
+https://yosef-phi.vercel.app/
 
 **Screenshot:**
 
-![Portfolio screenshot](<img width="1366" height="688" alt="Capture-1" src="https://github.com/user-attachments/assets/0206784c-1c13-4286-a9b0-f421883ca535" />
+(<img width="1366" height="688" alt="Capture-1" src="https://github.com/user-attachments/assets/0206784c-1c13-4286-a9b0-f421883ca535" />
 )
-![Portfolio screenshot](<img width="1366" height="688" alt="Capture-2" src="https://github.com/user-attachments/assets/45aa71d3-cc37-47f9-99a7-4bc74d681cf3" />
+(<img width="1366" height="688" alt="Capture-2" src="https://github.com/user-attachments/assets/45aa71d3-cc37-47f9-99a7-4bc74d681cf3" />
 )
-![Portfolio screenshot](<img width="1366" height="688" alt="Capture-3" src="https://github.com/user-attachments/assets/05f29c57-2d91-4d26-a002-63049487e80a" />
+(<img width="1366" height="688" alt="Capture-3" src="https://github.com/user-attachments/assets/05f29c57-2d91-4d26-a002-63049487e80a" />
 )
-![Portfolio screenshot](<img width="1366" height="686" alt="Capture-4" src="https://github.com/user-attachments/assets/ab65e5d9-28c1-4dfb-88e2-0458b5f57367" />
+(<img width="1366" height="686" alt="Capture-4" src="https://github.com/user-attachments/assets/ab65e5d9-28c1-4dfb-88e2-0458b5f57367" />
 )
-![Portfolio screenshot](<img width="1366" height="689" alt="Capture-5" src="https://github.com/user-attachments/assets/39164ade-d214-482a-b34f-f0e5a0579d4b" />
+(<img width="1366" height="689" alt="Capture-5" src="https://github.com/user-attachments/assets/39164ade-d214-482a-b34f-f0e5a0579d4b" />
 )
-![Portfolio screenshot](<img width="1362" height="689" alt="Capture-6" src="https://github.com/user-attachments/assets/9fca47ff-aa9f-4037-8ddb-af9fb4e0258a" />
+(<img width="1362" height="689" alt="Capture-6" src="https://github.com/user-attachments/assets/9fca47ff-aa9f-4037-8ddb-af9fb4e0258a" />
 )
-![Portfolio screenshot](<img width="1366" height="689" alt="Capture-7" src="https://github.com/user-attachments/assets/e1c407d7-5008-44ca-a7ce-81988961ec5a" />
+(<img width="1366" height="689" alt="Capture-7" src="https://github.com/user-attachments/assets/e1c407d7-5008-44ca-a7ce-81988961ec5a" />
 )
-![Portfolio screenshot](<img width="1366" height="687" alt="Capture-8" src="https://github.com/user-attachments/assets/ee9ea4a7-3010-48e5-b8a2-54ba84674d8a" />
+(<img width="1366" height="687" alt="Capture-8" src="https://github.com/user-attachments/assets/ee9ea4a7-3010-48e5-b8a2-54ba84674d8a" />
 )
-![Portfolio screenshot](<img width="1366" height="688" alt="Capture-9" src="https://github.com/user-attachments/assets/6af98f77-ced5-4b09-bc78-941a804ee6ae" />
+(<img width="1366" height="688" alt="Capture-9" src="https://github.com/user-attachments/assets/6af98f77-ced5-4b09-bc78-941a804ee6ae" />
 )
-![Portfolio screenshot](<img width="1366" height="690" alt="Capture-10" src="https://github.com/user-attachments/assets/9a6dbf85-0b93-4361-bc6c-3a729f61d298" />
+(<img width="1366" height="690" alt="Capture-10" src="https://github.com/user-attachments/assets/9a6dbf85-0b93-4361-bc6c-3a729f61d298" />
 )
-![Portfolio screenshot](<img width="1366" height="687" alt="Capture-11" src="https://github.com/user-attachments/assets/95780898-dbd3-479f-8f0e-9f868026cd82" />
+(<img width="1366" height="687" alt="Capture-11" src="https://github.com/user-attachments/assets/95780898-dbd3-479f-8f0e-9f868026cd82" />
 )
-![Portfolio screenshot](<img width="1365" height="689" alt="Capture-12" src="https://github.com/user-attachments/assets/214d5343-1312-4b67-876d-e748fccc28d6" />
+(<img width="1365" height="689" alt="Capture-12" src="https://github.com/user-attachments/assets/214d5343-1312-4b67-876d-e748fccc28d6" />
 )
-![Portfolio screenshot](<img width="1366" height="689" alt="Capture-13" src="https://github.com/user-attachments/assets/7eab3a7e-fcb9-46df-b6d8-24ca81c36bd7" />
+(<img width="1366" height="689" alt="Capture-13" src="https://github.com/user-attachments/assets/7eab3a7e-fcb9-46df-b6d8-24ca81c36bd7" />
 )
-![Portfolio screenshot](<img width="1366" height="687" alt="Capture-14" src="https://github.com/user-attachments/assets/2f8aa758-62b9-484b-9a65-a5edaa7e781e" />
+(<img width="1366" height="687" alt="Capture-14" src="https://github.com/user-attachments/assets/2f8aa758-62b9-484b-9a65-a5edaa7e781e" />
 )
 
 ## Tech stack
